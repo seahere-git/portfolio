@@ -1,0 +1,15 @@
+# 로컬 검토 전용 (공개 금지)
+planning/
+claude.me
+CLAUDE.md
+
+# 비밀값·환경설정
+.env
+.env.*
+!.env.example
+
+# 실행 산출물
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
